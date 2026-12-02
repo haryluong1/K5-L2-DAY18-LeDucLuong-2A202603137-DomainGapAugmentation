@@ -1,0 +1,31 @@
+{
+  "note": "Dùng offline augmentation: đổi phân bố màu hist theo ảnh train thật, dán thêm car và person cỡ nhỏ lên ảnh synthetic để thu hẹp domain gap.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.7
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_car": 4,
+    "paste_person": 2,
+    "blur": 0.5,
+    "jpeg": 20
+  },
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

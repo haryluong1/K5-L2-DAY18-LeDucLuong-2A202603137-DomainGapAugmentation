@@ -1,0 +1,21 @@
+{
+  "note": "Từ thu6, mở khóa toàn bộ backbone (freeze=0), thêm mosaic nhẹ 0.5 (bỏ mixup và hist để tránh mờ/lệch màu) với 1000 bước.",
+  "real": 3,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 1000,
+  "imgsz": 640,
+  "freeze": 0
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Lọc 100 ảnh synthetic ban ngày trời quang (bỏ đêm, mưa, sương) và lặp ảnh thật x2 để giảm nhiễu domain.",
+  "real": 2,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
